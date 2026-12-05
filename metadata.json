@@ -1,0 +1,6 @@
+{
+  "name": "ASAS Bahasa Inggris Kelas 9 — Media Pembelajaran Interaktif",
+  "description": "Media pembelajaran interaktif Kurikulum Merdeka Bahasa Inggris Kelas 9 berisi 50 soal pilihan ganda lengkap dengan Mode Latihan, Simulasi Ujian ASAS, pembahasan ramah siswa, dan analisis topik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
